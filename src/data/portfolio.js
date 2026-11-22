@@ -19,7 +19,7 @@ export const profile = {
 
   about: [
     'Results-driven Fullstack Software Engineer with over 10 years of experience delivering customer-directed corporate solutions using C#, C++, VBA, Python, React, and TypeScript. I have a proven track record of reducing operational overhead, streamlining pipelines, and building automated internal systems through rigorous and innovative problem-solving.',
-    'I combine technical execution with leadership experience in financial system implementations and stakeholder collaboration. I hold a BSc in Computing & IT with First Class Honours alongside industry certifications including CompTIA Security+ and PCAP Python Programming.',
+    'I combine technical execution with leadership experience in financial system implementations and stakeholder collaboration. I hold a BSc in Computing & IT with First Class Honours alongside industry certifications including Certified Full-Stack Developer from FreeCodeCamp. I am passionate about leveraging technology to solve complex business challenges and drive efficiency.',
   ],
 skills: [
   {
