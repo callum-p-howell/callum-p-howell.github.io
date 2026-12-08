@@ -131,6 +131,15 @@ function layout(profile, s, { withProjects }) {
       }
       advance(9.5, 1.3)
       paragraph(project.description, 9.1, 'normal', COLOR.ink, { k: 1.3 })
+      if (project.url) {
+        font(8.8, 'normal', COLOR.muted)
+        let label = clean(project.url.replace(/^https?:\/\//, '').replace(/\/$/, ''))
+        while (label.length > 4 && doc.getTextWidth(label) > width) {
+          label = label.slice(0, -4) + '...'
+        }
+        doc.textWithLink(label, left, baseline(8.8), { url: project.url })
+        advance(8.8, 1.3)
+      }
     })
   }
 
